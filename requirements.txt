@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pdfplumber
+pymupdf
+pytesseract
+pillow
+pydantic
+python-multipart
+pydantic>=2.0
